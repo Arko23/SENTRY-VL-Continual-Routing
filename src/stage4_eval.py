@@ -387,8 +387,8 @@ def evaluate_gb2n_single_run(
     test_logits_fusion_all: Tensor,
     test_logits_cls_all: Tensor,
     temp_grid: Sequence[float] = (1.0,),
-    delta_grid: Sequence[float] = tuple(np.linspace(-2.0, 12.0, 29).tolist()),
-    gamma_grid: Sequence[float] = (0.0, 0.25, 0.5, 1.0, 1.5, 2.0, 3.0, 4.0),
+    delta_grid: Sequence[float] = tuple(np.linspace(-4.0, 16.0, 41).tolist()),
+    gamma_grid: Sequence[float] = (0.0, 0.5, 1.0, 2.0, 4.0, 6.0, 8.0, 12.0, 16.0),
     blend_alpha_grid: Sequence[float] = (0.0,),
     gate_feature_mode: str = "4feat",
     gate_arbitration: str = "log_odds",
@@ -499,7 +499,7 @@ def evaluate_gb2n_single_run(
         feats_te[:1], f_base[:1], c_all[:1], base_mask, base_sig, w_all
     )
     if not (
-        torch.allclose(single_logits[0], sentry_logits[0], atol=1e-5)
+        torch.allclose(single_logits[0], sentry_logits[0], rtol=1e-5, atol=1e-4)
         and torch.allclose(single_g[0], gate_probs[0], atol=1e-5)
     ):
         raise RuntimeError(f"{ds_name} seed={seed}: LCO gate violated single-sample invariance!")

@@ -11,10 +11,10 @@ lco_calibration:
   small_class_threshold: 10
   default_folds: 2
   temp_grid: [1.0]
-  delta_min: -2.0
-  delta_max: 12.0
-  delta_steps: 29
-  gamma_grid: [0.0, 0.25, 0.5, 1.0, 1.5, 2.0, 3.0, 4.0]
+  delta_min: -4.0
+  delta_max: 16.0
+  delta_steps: 41
+  gamma_grid: [0.0, 0.5, 1.0, 2.0, 4.0, 6.0, 8.0, 12.0, 16.0]
   blend_alpha_grid: [0.0]
   gate_feature_mode: 4feat
   gate_arbitration: log_odds
