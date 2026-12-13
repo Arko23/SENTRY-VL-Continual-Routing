@@ -1,0 +1,15 @@
+dataset,method,base_acc,novel_acc,hm
+EuroSAT,Zero-Shot CLIP (Standard B2N),54.98,52.77,53.85
+EuroSAT,MMRL++ Official (Standard B2N),96.94,78.18,86.51
+OxfordPets,Zero-Shot CLIP (Standard B2N),87.77,93.91,90.73
+OxfordPets,MMRL++ Official (Standard B2N),95.08,96.63,95.85
+DTD,Zero-Shot CLIP (Standard B2N),50.52,54.78,52.57
+DTD,MMRL++ Official (Standard B2N),84.24,62.75,71.92
+Caltech101,Zero-Shot CLIP (Standard B2N),84.98,93.59,89.08
+Caltech101,MMRL++ Official (Standard B2N),94.23,95.22,94.72
+FGVCAircraft,Zero-Shot CLIP (Standard B2N),23.29,29.87,26.17
+FGVCAircraft,MMRL++ Official (Standard B2N),50.52,33.59,40.35
+Flowers102,Zero-Shot CLIP (Standard B2N),64.21,74.51,68.98
+Flowers102,MMRL++ Official (Standard B2N),97.98,77.03,86.25
+Macro Mean,Zero-Shot CLIP (Standard B2N),60.96,66.57,63.56
+Macro Mean,MMRL++ Official (Standard B2N),86.5,73.9,79.27

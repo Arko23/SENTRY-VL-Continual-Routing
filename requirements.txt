@@ -1,0 +1,23 @@
+# Core SENTRY-VL v2.5 runtime & evaluation
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.24.0
+scipy>=1.11.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.8.0
+PyYAML>=6.0
+Pillow>=10.0.0
+
+# End-to-end CLIP feature caching, MMRL++ bridge & cloud notebooks
+open_clip_torch>=2.24.0
+datasets>=2.18.0
+nbformat>=5.9.0
+yacs>=0.1.8
+ftfy>=6.1.0
+regex>=2023.10.0
+gdown>=5.1.0
+tqdm>=4.66.0
+
+# Automated unit + zero-leakage firewall test suite
+pytest>=8.0.0

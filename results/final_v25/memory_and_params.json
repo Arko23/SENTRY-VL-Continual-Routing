@@ -1,0 +1,17 @@
+{
+  "sentry_inv_wishart_total_mb_fp16": 7.3799,
+  "sentry_inv_wishart_per_task_mb_fp16": 0.738,
+  "sentry_low_rank_total_mb_fp16": 3.0074,
+  "sentry_low_rank_per_task_mb_fp16": 0.3007,
+  "sentry_diagonal_total_mb_fp16": 1.1703,
+  "sentry_diagonal_per_task_mb_fp16": 0.117,
+  "mmrlpp_specialist": {
+    "trainable_params_per_specialist": 813312,
+    "trainable_mb_fp16_per_specialist": 1.5513,
+    "total_10_specialists_mb_fp16": 15.513
+  },
+  "rail_primal_total_mb_fp16": 153.125,
+  "rail_primal_per_task_mb_fp16": 15.3125,
+  "rail_dual_total_mb_fp16": 153.125,
+  "rail_dual_per_task_mb_fp16": 15.3125
+}

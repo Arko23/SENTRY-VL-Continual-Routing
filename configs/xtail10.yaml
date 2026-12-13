@@ -1,0 +1,40 @@
+experiment: xtail10
+backbone: ViT-B-16
+pretrained: openai
+shots: 16
+seeds: [1, 2, 3]
+mmrlpp_epochs: 20
+mmrlpp_config: configs/trainers/MMRLpp/vit_b16.yaml
+router:
+  alpha: 0.05
+  top_k: 1
+  covariance_mode: inv_wishart_full
+  kappa: 0.50
+  kappa_df: 10.0
+  low_rank: 64
+  use_view2: true
+  ridge_lambda: 10.0
+  logit_scale: 25.0
+  fusion_mode: fixed
+  beta: 0.50
+  tie_breaker: ncm_cosine
+  deferral_mode: vocab_aware_smooth
+  vocab_semantic_scale: 2.0
+  output_mode: defer_to_clip
+datasets:
+  - FGVCAircraft
+  - Caltech101
+  - DTD
+  - EuroSAT
+  - Flowers102
+  - Food101
+  - MNIST
+  - OxfordPets
+  - StanfordCars
+  - SUN397
+task_orders:
+  - Order-I_Alpha
+  - Order-II_Reverse
+  - Order-III_FineGrainedFirst
+  - Order-IV_RandomFixed
+bootstrap_resamples: 2000

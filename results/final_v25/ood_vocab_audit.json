@@ -1,0 +1,72 @@
+{
+  "KMNIST": {
+    "tier": "far",
+    "num_classes_total": 10,
+    "num_classes_kept": 10,
+    "num_classes_dropped": 0,
+    "dropped_reasons": {},
+    "max_kept_text_cosine": 0.7599,
+    "num_samples_raw": 10000,
+    "num_samples_kept": 10000
+  },
+  "EMNIST-Letters": {
+    "tier": "far",
+    "num_classes_total": 26,
+    "num_classes_kept": 26,
+    "num_classes_dropped": 0,
+    "dropped_reasons": {},
+    "max_kept_text_cosine": 0.8252,
+    "num_samples_raw": 20800,
+    "num_samples_kept": 20800
+  },
+  "FashionMNIST": {
+    "tier": "far",
+    "num_classes_total": 10,
+    "num_classes_kept": 10,
+    "num_classes_dropped": 0,
+    "dropped_reasons": {},
+    "max_kept_text_cosine": 0.885,
+    "num_samples_raw": 10000,
+    "num_samples_kept": 10000
+  },
+  "GTSRB": {
+    "tier": "near",
+    "num_classes_total": 43,
+    "num_classes_kept": 42,
+    "num_classes_dropped": 1,
+    "dropped_reasons": {
+      "stop": "clip_text_cosine=0.921>=0.92:stop_sign"
+    },
+    "max_kept_text_cosine": 0.8611,
+    "num_samples_raw": 12630,
+    "num_samples_kept": 12360
+  },
+  "NINCO": {
+    "tier": "near",
+    "num_classes_total": 64,
+    "num_classes_kept": 47,
+    "num_classes_dropped": 17,
+    "dropped_reasons": {
+      "chicken quesadilla": "exact_normalized_match:chicken quesadilla",
+      "creme brulee": "exact_normalized_match:creme brulee",
+      "cup cakes": "exact_normalized_match:cup cakes",
+      "donuts": "exact_normalized_match:donuts",
+      "f forest path": "clip_text_cosine=0.967>=0.92:forest path",
+      "french fries": "exact_normalized_match:french fries",
+      "gramophone": "exact_normalized_match:gramophone",
+      "hindu temple": "clip_text_cosine=0.941>=0.92:temple south asia",
+      "octopus bimaculoides": "clip_text_cosine=0.945>=0.92:octopus",
+      "octopus rubescens": "clip_text_cosine=0.939>=0.92:octopus",
+      "pyramid": "exact_normalized_match:pyramid",
+      "s sky": "clip_text_cosine=0.982>=0.92:sky",
+      "scissors": "exact_normalized_match:scissors",
+      "spaghetti bolognese": "exact_normalized_match:spaghetti bolognese",
+      "stapler": "exact_normalized_match:stapler",
+      "waffles": "exact_normalized_match:waffles",
+      "windsor chair": "exact_normalized_match:windsor_chair"
+    },
+    "max_kept_text_cosine": 0.9107,
+    "num_samples_raw": 5878,
+    "num_samples_kept": 4425
+  }
+}

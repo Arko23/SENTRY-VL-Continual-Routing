@@ -1,0 +1,19 @@
+experiment: open_world_safety_track3
+mode: open_world_safety
+conjunctive_mode: conjunctive
+eval_steps: [5, 10]
+mcm_temperature: 1.0
+vocab_cosine_threshold: 0.92
+target_coverages: [0.80, 0.90, 0.95]
+far_ood_datasets:
+  - KMNIST
+  - EMNIST-Letters
+  - FashionMNIST
+near_ood_datasets:
+  - GTSRB
+  - NINCO
+banned_contaminated_datasets:
+  - SVHN
+  - Textures
+  - Places365
+  - CIFAR100

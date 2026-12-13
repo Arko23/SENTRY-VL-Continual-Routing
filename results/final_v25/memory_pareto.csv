@@ -1,0 +1,7 @@
+method,memory_mb_per_task,accuracy,last_accuracy,transfer_accuracy
+Diagonal v1,0.117,64.26,81.86,46.17
+SENTRY Low-Rank (r=64),0.3007,64.67,80.14,48.04
+SENTRY Low-Rank (r=128),0.3635,67.78,81.62,53.73
+SENTRY Full v2.5 (Ours),0.738,70.35,83.72,57.08
+RAIL-Dual,15.3125,66.85,77.14,59.32
+RAIL-Primal,15.3125,67.17,77.6,59.31

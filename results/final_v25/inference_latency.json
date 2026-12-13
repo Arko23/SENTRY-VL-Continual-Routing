@@ -1,0 +1,19 @@
+{
+  "router_level1_cpu": {
+    "batch_size": 256.0,
+    "router_batch_ms_t1": 12.1948,
+    "router_per_image_ms_t1": 0.047636,
+    "router_batch_ms_t5": 51.8391,
+    "router_per_image_ms_t5": 0.202496,
+    "router_batch_ms_t10": 118.6085,
+    "router_per_image_ms_t10": 0.463315
+  },
+  "specialist_gpu": {
+    "device": "Tesla T4",
+    "batch_size": 64,
+    "clip_vitb16_ms_per_image": 3.511,
+    "sentry_top1_specialist_suffix_ms_per_image": 2.0438,
+    "naive_10_specialist_suffix_ms_per_image": 20.756,
+    "specialist_speedup_o1_vs_o10": 10.16
+  }
+}

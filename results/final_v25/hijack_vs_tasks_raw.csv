@@ -1,0 +1,649 @@
+order,seed,method,num_experts,hijack_rate_pct
+Order-I_Alpha,1,MMRL++ + NCM,1,100.0
+Order-I_Alpha,1,MMRL++ + Raw Energy,1,100.0
+Order-I_Alpha,1,Diagonal Conformal (v1),1,0.3374775746778908
+Order-I_Alpha,1,SENTRY-VL NP (Ablation),1,0.2007301559422399
+Order-I_Alpha,1,SENTRY-VL v2.4 (Ours),1,0.2007301559422399
+Order-I_Alpha,1,SENTRY-VL v2.5 (Ours),1,0.3713507884931438
+Order-I_Alpha,1,MMRL++ + NCM,2,100.0
+Order-I_Alpha,1,MMRL++ + Raw Energy,2,100.0
+Order-I_Alpha,1,Diagonal Conformal (v1),2,19.462464050348856
+Order-I_Alpha,1,SENTRY-VL NP (Ablation),2,21.716813474509603
+Order-I_Alpha,1,SENTRY-VL v2.4 (Ours),2,6.465133674666942
+Order-I_Alpha,1,SENTRY-VL v2.5 (Ours),2,2.8901585008834263
+Order-I_Alpha,1,MMRL++ + NCM,3,100.0
+Order-I_Alpha,1,MMRL++ + Raw Energy,3,100.0
+Order-I_Alpha,1,Diagonal Conformal (v1),3,27.387356428184354
+Order-I_Alpha,1,SENTRY-VL NP (Ablation),3,24.188794459350508
+Order-I_Alpha,1,SENTRY-VL v2.4 (Ours),3,14.85084391810624
+Order-I_Alpha,1,SENTRY-VL v2.5 (Ours),3,9.201813399595554
+Order-I_Alpha,1,MMRL++ + NCM,4,100.0
+Order-I_Alpha,1,MMRL++ + Raw Energy,4,100.0
+Order-I_Alpha,1,Diagonal Conformal (v1),4,25.737743115996654
+Order-I_Alpha,1,SENTRY-VL NP (Ablation),4,22.73057470634192
+Order-I_Alpha,1,SENTRY-VL v2.4 (Ours),4,13.739223399443523
+Order-I_Alpha,1,SENTRY-VL v2.5 (Ours),4,8.447210076892501
+Order-I_Alpha,1,MMRL++ + NCM,5,100.0
+Order-I_Alpha,1,MMRL++ + Raw Energy,5,100.0
+Order-I_Alpha,1,Diagonal Conformal (v1),5,22.716659182757073
+Order-I_Alpha,1,SENTRY-VL NP (Ablation),5,17.543780871127076
+Order-I_Alpha,1,SENTRY-VL v2.4 (Ours),5,8.997156114354139
+Order-I_Alpha,1,SENTRY-VL v2.5 (Ours),5,5.243227061817093
+Order-I_Alpha,1,MMRL++ + NCM,6,100.0
+Order-I_Alpha,1,MMRL++ + Raw Energy,6,100.0
+Order-I_Alpha,1,Diagonal Conformal (v1),6,32.97882579403272
+Order-I_Alpha,1,SENTRY-VL NP (Ablation),6,25.1948989412897
+Order-I_Alpha,1,SENTRY-VL v2.4 (Ours),6,10.132338787295476
+Order-I_Alpha,1,SENTRY-VL v2.5 (Ours),6,6.20548604427334
+Order-I_Alpha,1,MMRL++ + NCM,7,100.0
+Order-I_Alpha,1,MMRL++ + Raw Energy,7,100.0
+Order-I_Alpha,1,Diagonal Conformal (v1),7,12.566539923954373
+Order-I_Alpha,1,SENTRY-VL NP (Ablation),7,9.280735107731305
+Order-I_Alpha,1,SENTRY-VL v2.4 (Ours),7,7.595057034220532
+Order-I_Alpha,1,SENTRY-VL v2.5 (Ours),7,3.653358681875792
+Order-I_Alpha,1,MMRL++ + NCM,8,100.0
+Order-I_Alpha,1,MMRL++ + Raw Energy,8,100.0
+Order-I_Alpha,1,Diagonal Conformal (v1),8,8.303753899107239
+Order-I_Alpha,1,SENTRY-VL NP (Ablation),8,4.420780897063569
+Order-I_Alpha,1,SENTRY-VL v2.4 (Ours),8,4.883295686780682
+Order-I_Alpha,1,SENTRY-VL v2.5 (Ours),8,2.749991036535083
+Order-I_Alpha,1,MMRL++ + NCM,9,100.0
+Order-I_Alpha,1,MMRL++ + Raw Energy,9,100.0
+Order-I_Alpha,1,Diagonal Conformal (v1),9,11.571788413098236
+Order-I_Alpha,1,SENTRY-VL NP (Ablation),9,5.435768261964736
+Order-I_Alpha,1,SENTRY-VL v2.4 (Ours),9,5.5566750629722925
+Order-I_Alpha,1,SENTRY-VL v2.5 (Ours),9,3.672544080604534
+Order-II_Reverse,1,MMRL++ + NCM,1,100.0
+Order-II_Reverse,1,MMRL++ + Raw Energy,1,100.0
+Order-II_Reverse,1,Diagonal Conformal (v1),1,40.75674135966578
+Order-II_Reverse,1,SENTRY-VL NP (Ablation),1,8.771679959488543
+Order-II_Reverse,1,SENTRY-VL v2.4 (Ours),1,8.771679959488543
+Order-II_Reverse,1,SENTRY-VL v2.5 (Ours),1,3.459298645398152
+Order-II_Reverse,1,MMRL++ + NCM,2,100.0
+Order-II_Reverse,1,MMRL++ + Raw Energy,2,100.0
+Order-II_Reverse,1,Diagonal Conformal (v1),2,45.243059962648005
+Order-II_Reverse,1,SENTRY-VL NP (Ablation),2,9.192943011006147
+Order-II_Reverse,1,SENTRY-VL v2.4 (Ours),2,9.506627259705173
+Order-II_Reverse,1,SENTRY-VL v2.5 (Ours),2,3.985421841852369
+Order-II_Reverse,1,MMRL++ + NCM,3,100.0
+Order-II_Reverse,1,MMRL++ + Raw Energy,3,100.0
+Order-II_Reverse,1,Diagonal Conformal (v1),3,46.47643836680782
+Order-II_Reverse,1,SENTRY-VL NP (Ablation),3,9.597529233518511
+Order-II_Reverse,1,SENTRY-VL v2.4 (Ours),3,9.785944601996814
+Order-II_Reverse,1,SENTRY-VL v2.5 (Ours),3,4.30830193077192
+Order-II_Reverse,1,MMRL++ + NCM,4,100.0
+Order-II_Reverse,1,MMRL++ + Raw Energy,4,100.0
+Order-II_Reverse,1,Diagonal Conformal (v1),4,34.18832264596693
+Order-II_Reverse,1,SENTRY-VL NP (Ablation),4,11.906369027530014
+Order-II_Reverse,1,SENTRY-VL v2.4 (Ours),4,12.140205390289765
+Order-II_Reverse,1,SENTRY-VL v2.5 (Ours),4,5.763945807820259
+Order-II_Reverse,1,MMRL++ + NCM,5,100.0
+Order-II_Reverse,1,MMRL++ + Raw Energy,5,100.0
+Order-II_Reverse,1,Diagonal Conformal (v1),5,70.42262198127156
+Order-II_Reverse,1,SENTRY-VL NP (Ablation),5,27.587481517989158
+Order-II_Reverse,1,SENTRY-VL v2.4 (Ours),5,27.58132084770823
+Order-II_Reverse,1,SENTRY-VL v2.5 (Ours),5,13.972400197141448
+Order-II_Reverse,1,MMRL++ + NCM,6,100.0
+Order-II_Reverse,1,MMRL++ + Raw Energy,6,100.0
+Order-II_Reverse,1,Diagonal Conformal (v1),6,70.07834969751066
+Order-II_Reverse,1,SENTRY-VL NP (Ablation),6,35.50530596052762
+Order-II_Reverse,1,SENTRY-VL v2.4 (Ours),6,35.495388277298424
+Order-II_Reverse,1,SENTRY-VL v2.5 (Ours),6,22.54289397996628
+Order-II_Reverse,1,MMRL++ + NCM,7,100.0
+Order-II_Reverse,1,MMRL++ + Raw Energy,7,100.0
+Order-II_Reverse,1,Diagonal Conformal (v1),7,65.20384667479344
+Order-II_Reverse,1,SENTRY-VL NP (Ablation),7,45.686035486929434
+Order-II_Reverse,1,SENTRY-VL v2.4 (Ours),7,45.67249085737505
+Order-II_Reverse,1,SENTRY-VL v2.5 (Ours),7,28.132195584450766
+Order-II_Reverse,1,MMRL++ + NCM,8,100.0
+Order-II_Reverse,1,MMRL++ + Raw Energy,8,100.0
+Order-II_Reverse,1,Diagonal Conformal (v1),8,64.80101762674904
+Order-II_Reverse,1,SENTRY-VL NP (Ablation),8,51.35380701435581
+Order-II_Reverse,1,SENTRY-VL v2.4 (Ours),8,51.680901326549154
+Order-II_Reverse,1,SENTRY-VL v2.5 (Ours),8,29.22042522260585
+Order-II_Reverse,1,MMRL++ + NCM,9,100.0
+Order-II_Reverse,1,MMRL++ + Raw Energy,9,100.0
+Order-II_Reverse,1,Diagonal Conformal (v1),9,79.02790279027903
+Order-II_Reverse,1,SENTRY-VL NP (Ablation),9,77.46774677467747
+Order-II_Reverse,1,SENTRY-VL v2.4 (Ours),9,77.46774677467747
+Order-II_Reverse,1,SENTRY-VL v2.5 (Ours),9,49.204920492049204
+Order-III_FineGrainedFirst,1,MMRL++ + NCM,1,100.0
+Order-III_FineGrainedFirst,1,MMRL++ + Raw Energy,1,100.0
+Order-III_FineGrainedFirst,1,Diagonal Conformal (v1),1,0.3374775746778908
+Order-III_FineGrainedFirst,1,SENTRY-VL NP (Ablation),1,0.2007301559422399
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.4 (Ours),1,0.2007301559422399
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.5 (Ours),1,0.3713507884931438
+Order-III_FineGrainedFirst,1,MMRL++ + NCM,2,100.0
+Order-III_FineGrainedFirst,1,MMRL++ + Raw Energy,2,100.0
+Order-III_FineGrainedFirst,1,Diagonal Conformal (v1),2,0.4716191326672992
+Order-III_FineGrainedFirst,1,SENTRY-VL NP (Ablation),2,0.2344142434559357
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.4 (Ours),2,0.2651113467656416
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.5 (Ours),2,0.48417703856672434
+Order-III_FineGrainedFirst,1,MMRL++ + NCM,3,100.0
+Order-III_FineGrainedFirst,1,MMRL++ + Raw Energy,3,100.0
+Order-III_FineGrainedFirst,1,Diagonal Conformal (v1),3,0.5860895312810025
+Order-III_FineGrainedFirst,1,SENTRY-VL NP (Ablation),3,0.3220439872403425
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.4 (Ours),3,0.3540957584822723
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.5 (Ours),3,0.6074573787756223
+Order-III_FineGrainedFirst,1,MMRL++ + NCM,4,100.0
+Order-III_FineGrainedFirst,1,MMRL++ + Raw Energy,4,100.0
+Order-III_FineGrainedFirst,1,Diagonal Conformal (v1),4,0.65642683912692
+Order-III_FineGrainedFirst,1,SENTRY-VL NP (Ablation),4,0.36216653193209375
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.4 (Ours),4,0.39611964430072755
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.5 (Ours),4,0.6677445432497979
+Order-III_FineGrainedFirst,1,MMRL++ + NCM,5,100.0
+Order-III_FineGrainedFirst,1,MMRL++ + Raw Energy,5,100.0
+Order-III_FineGrainedFirst,1,Diagonal Conformal (v1),5,1.3633879781420766
+Order-III_FineGrainedFirst,1,SENTRY-VL NP (Ablation),5,0.76775956284153
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.4 (Ours),5,0.8306010928961749
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.5 (Ours),5,1.325136612021858
+Order-III_FineGrainedFirst,1,MMRL++ + NCM,6,100.0
+Order-III_FineGrainedFirst,1,MMRL++ + Raw Energy,6,100.0
+Order-III_FineGrainedFirst,1,Diagonal Conformal (v1),6,40.06912442396313
+Order-III_FineGrainedFirst,1,SENTRY-VL NP (Ablation),6,30.486751152073733
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.4 (Ours),6,11.362327188940093
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.5 (Ours),6,8.10483870967742
+Order-III_FineGrainedFirst,1,MMRL++ + NCM,7,100.0
+Order-III_FineGrainedFirst,1,MMRL++ + Raw Energy,7,100.0
+Order-III_FineGrainedFirst,1,Diagonal Conformal (v1),7,87.62609280430397
+Order-III_FineGrainedFirst,1,SENTRY-VL NP (Ablation),7,69.65030262273034
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.4 (Ours),7,25.04371217215871
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.5 (Ours),7,21.0827168796234
+Order-III_FineGrainedFirst,1,MMRL++ + NCM,8,100.0
+Order-III_FineGrainedFirst,1,MMRL++ + Raw Energy,8,100.0
+Order-III_FineGrainedFirst,1,Diagonal Conformal (v1),8,94.98425196850394
+Order-III_FineGrainedFirst,1,SENTRY-VL NP (Ablation),8,75.81889763779527
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.4 (Ours),8,23.858267716535433
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.5 (Ours),8,21.590551181102363
+Order-III_FineGrainedFirst,1,MMRL++ + NCM,9,100.0
+Order-III_FineGrainedFirst,1,MMRL++ + Raw Energy,9,100.0
+Order-III_FineGrainedFirst,1,Diagonal Conformal (v1),9,97.92
+Order-III_FineGrainedFirst,1,SENTRY-VL NP (Ablation),9,79.88
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.4 (Ours),9,18.16
+Order-III_FineGrainedFirst,1,SENTRY-VL v2.5 (Ours),9,16.05
+Order-IV_RandomFixed,1,MMRL++ + NCM,1,100.0
+Order-IV_RandomFixed,1,MMRL++ + Raw Energy,1,100.0
+Order-IV_RandomFixed,1,Diagonal Conformal (v1),1,0.031116974932164993
+Order-IV_RandomFixed,1,SENTRY-VL NP (Ablation),1,0.012446789972865998
+Order-IV_RandomFixed,1,SENTRY-VL v2.4 (Ours),1,0.012446789972865998
+Order-IV_RandomFixed,1,SENTRY-VL v2.5 (Ours),1,0.006223394986432999
+Order-IV_RandomFixed,1,MMRL++ + NCM,2,100.0
+Order-IV_RandomFixed,1,MMRL++ + Raw Energy,2,100.0
+Order-IV_RandomFixed,1,Diagonal Conformal (v1),2,0.0612992839721936
+Order-IV_RandomFixed,1,SENTRY-VL NP (Ablation),2,0.02086784135223612
+Order-IV_RandomFixed,1,SENTRY-VL v2.4 (Ours),2,0.029997521943839422
+Order-IV_RandomFixed,1,SENTRY-VL v2.5 (Ours),2,0.02608480169029515
+Order-IV_RandomFixed,1,MMRL++ + NCM,3,100.0
+Order-IV_RandomFixed,1,MMRL++ + Raw Energy,3,100.0
+Order-IV_RandomFixed,1,Diagonal Conformal (v1),3,39.557925487918624
+Order-IV_RandomFixed,1,SENTRY-VL NP (Ablation),3,8.723580240395615
+Order-IV_RandomFixed,1,SENTRY-VL v2.4 (Ours),3,9.047392781092164
+Order-IV_RandomFixed,1,SENTRY-VL v2.5 (Ours),3,3.827675413124967
+Order-IV_RandomFixed,1,MMRL++ + NCM,4,100.0
+Order-IV_RandomFixed,1,MMRL++ + Raw Energy,4,100.0
+Order-IV_RandomFixed,1,Diagonal Conformal (v1),4,27.193900433547615
+Order-IV_RandomFixed,1,SENTRY-VL NP (Ablation),4,10.575998974862781
+Order-IV_RandomFixed,1,SENTRY-VL v2.4 (Ours),4,10.954018324327787
+Order-IV_RandomFixed,1,SENTRY-VL v2.5 (Ours),4,4.719902611964206
+Order-IV_RandomFixed,1,MMRL++ + NCM,5,100.0
+Order-IV_RandomFixed,1,MMRL++ + Raw Energy,5,100.0
+Order-IV_RandomFixed,1,Diagonal Conformal (v1),5,23.30650724304438
+Order-IV_RandomFixed,1,SENTRY-VL NP (Ablation),5,9.574614853989424
+Order-IV_RandomFixed,1,SENTRY-VL v2.4 (Ours),5,6.999310186249713
+Order-IV_RandomFixed,1,SENTRY-VL v2.5 (Ours),5,2.8397332720165553
+Order-IV_RandomFixed,1,MMRL++ + NCM,6,100.0
+Order-IV_RandomFixed,1,MMRL++ + Raw Energy,6,100.0
+Order-IV_RandomFixed,1,Diagonal Conformal (v1),6,23.419651500484026
+Order-IV_RandomFixed,1,SENTRY-VL NP (Ablation),6,13.213939980638916
+Order-IV_RandomFixed,1,SENTRY-VL v2.4 (Ours),6,10.58809293320426
+Order-IV_RandomFixed,1,SENTRY-VL v2.5 (Ours),6,5.244433688286544
+Order-IV_RandomFixed,1,MMRL++ + NCM,7,100.0
+Order-IV_RandomFixed,1,MMRL++ + Raw Energy,7,100.0
+Order-IV_RandomFixed,1,Diagonal Conformal (v1),7,26.548273686108356
+Order-IV_RandomFixed,1,SENTRY-VL NP (Ablation),7,15.31596502298747
+Order-IV_RandomFixed,1,SENTRY-VL v2.4 (Ours),7,11.541813155443373
+Order-IV_RandomFixed,1,SENTRY-VL v2.5 (Ours),7,6.148021274677725
+Order-IV_RandomFixed,1,MMRL++ + NCM,8,100.0
+Order-IV_RandomFixed,1,MMRL++ + Raw Energy,8,100.0
+Order-IV_RandomFixed,1,Diagonal Conformal (v1),8,26.672823975285837
+Order-IV_RandomFixed,1,SENTRY-VL NP (Ablation),8,19.325456224720533
+Order-IV_RandomFixed,1,SENTRY-VL v2.4 (Ours),8,20.45606547979235
+Order-IV_RandomFixed,1,SENTRY-VL v2.5 (Ours),8,12.621421064365107
+Order-IV_RandomFixed,1,MMRL++ + NCM,9,100.0
+Order-IV_RandomFixed,1,MMRL++ + Raw Energy,9,100.0
+Order-IV_RandomFixed,1,Diagonal Conformal (v1),9,15.267326732673267
+Order-IV_RandomFixed,1,SENTRY-VL NP (Ablation),9,5.4970297029702975
+Order-IV_RandomFixed,1,SENTRY-VL v2.4 (Ours),9,9.508910891089108
+Order-IV_RandomFixed,1,SENTRY-VL v2.5 (Ours),9,4.796039603960396
+Order-I_Alpha,2,MMRL++ + NCM,1,100.0
+Order-I_Alpha,2,MMRL++ + Raw Energy,1,100.0
+Order-I_Alpha,2,Diagonal Conformal (v1),1,0.32995019383005686
+Order-I_Alpha,2,SENTRY-VL NP (Ablation),1,0.1781480133987379
+Order-I_Alpha,2,SENTRY-VL v2.4 (Ours),1,0.1781480133987379
+Order-I_Alpha,2,SENTRY-VL v2.5 (Ours),1,0.3437503920510858
+Order-I_Alpha,2,MMRL++ + NCM,2,100.0
+Order-I_Alpha,2,MMRL++ + Raw Energy,2,100.0
+Order-I_Alpha,2,Diagonal Conformal (v1),2,16.49879415519932
+Order-I_Alpha,2,SENTRY-VL NP (Ablation),2,17.290653735539536
+Order-I_Alpha,2,SENTRY-VL v2.4 (Ours),2,5.7145436490024375
+Order-I_Alpha,2,SENTRY-VL v2.5 (Ours),2,2.6064303124879094
+Order-I_Alpha,2,MMRL++ + NCM,3,100.0
+Order-I_Alpha,2,MMRL++ + Raw Energy,3,100.0
+Order-I_Alpha,2,Diagonal Conformal (v1),3,27.635839754688803
+Order-I_Alpha,2,SENTRY-VL NP (Ablation),3,21.426400031721275
+Order-I_Alpha,2,SENTRY-VL v2.4 (Ours),3,16.64441771633249
+Order-I_Alpha,2,SENTRY-VL v2.5 (Ours),3,10.02260140895333
+Order-I_Alpha,2,MMRL++ + NCM,4,100.0
+Order-I_Alpha,2,MMRL++ + Raw Energy,4,100.0
+Order-I_Alpha,2,Diagonal Conformal (v1),4,25.920037281212736
+Order-I_Alpha,2,SENTRY-VL NP (Ablation),4,21.576501870913802
+Order-I_Alpha,2,SENTRY-VL v2.4 (Ours),4,15.462108855658657
+Order-I_Alpha,2,SENTRY-VL v2.5 (Ours),4,9.121561424909881
+Order-I_Alpha,2,MMRL++ + NCM,5,100.0
+Order-I_Alpha,2,MMRL++ + Raw Energy,5,100.0
+Order-I_Alpha,2,Diagonal Conformal (v1),5,22.74958838497231
+Order-I_Alpha,2,SENTRY-VL NP (Ablation),5,17.952402334979794
+Order-I_Alpha,2,SENTRY-VL v2.4 (Ours),5,11.632989073491991
+Order-I_Alpha,2,SENTRY-VL v2.5 (Ours),5,6.973506960035923
+Order-I_Alpha,2,MMRL++ + NCM,6,100.0
+Order-I_Alpha,2,MMRL++ + Raw Energy,6,100.0
+Order-I_Alpha,2,Diagonal Conformal (v1),6,33.29884504331088
+Order-I_Alpha,2,SENTRY-VL NP (Ablation),6,26.944177093359
+Order-I_Alpha,2,SENTRY-VL v2.4 (Ours),6,14.46342637151107
+Order-I_Alpha,2,SENTRY-VL v2.5 (Ours),6,8.989412897016361
+Order-I_Alpha,2,MMRL++ + NCM,7,100.0
+Order-I_Alpha,2,MMRL++ + Raw Energy,7,100.0
+Order-I_Alpha,2,Diagonal Conformal (v1),7,12.47148288973384
+Order-I_Alpha,2,SENTRY-VL NP (Ablation),7,8.20659062103929
+Order-I_Alpha,2,SENTRY-VL v2.4 (Ours),7,6.99936628643853
+Order-I_Alpha,2,SENTRY-VL v2.5 (Ours),7,3.1051964512040557
+Order-I_Alpha,2,MMRL++ + NCM,8,100.0
+Order-I_Alpha,2,MMRL++ + Raw Energy,8,100.0
+Order-I_Alpha,2,Diagonal Conformal (v1),8,9.300491197877452
+Order-I_Alpha,2,SENTRY-VL NP (Ablation),8,4.890466458714281
+Order-I_Alpha,2,SENTRY-VL v2.4 (Ours),8,4.531927862034348
+Order-I_Alpha,2,SENTRY-VL v2.5 (Ours),8,2.5599655802947185
+Order-I_Alpha,2,MMRL++ + NCM,9,100.0
+Order-I_Alpha,2,MMRL++ + Raw Energy,9,100.0
+Order-I_Alpha,2,Diagonal Conformal (v1),9,12.992443324937028
+Order-I_Alpha,2,SENTRY-VL NP (Ablation),9,6.3727959697733
+Order-I_Alpha,2,SENTRY-VL v2.4 (Ours),9,5.340050377833753
+Order-I_Alpha,2,SENTRY-VL v2.5 (Ours),9,3.455919395465995
+Order-II_Reverse,2,MMRL++ + NCM,1,100.0
+Order-II_Reverse,2,MMRL++ + Raw Energy,1,100.0
+Order-II_Reverse,2,Diagonal Conformal (v1),1,39.97974427142676
+Order-II_Reverse,2,SENTRY-VL NP (Ablation),1,8.393467527535131
+Order-II_Reverse,2,SENTRY-VL v2.4 (Ours),1,8.393467527535131
+Order-II_Reverse,2,SENTRY-VL v2.5 (Ours),1,3.9973414356247625
+Order-II_Reverse,2,MMRL++ + NCM,2,100.0
+Order-II_Reverse,2,MMRL++ + Raw Energy,2,100.0
+Order-II_Reverse,2,Diagonal Conformal (v1),2,44.013707820347776
+Order-II_Reverse,2,SENTRY-VL NP (Ablation),2,8.772279741074504
+Order-II_Reverse,2,SENTRY-VL v2.4 (Ours),2,9.058765933527951
+Order-II_Reverse,2,SENTRY-VL v2.5 (Ours),2,4.571086653007199
+Order-II_Reverse,2,MMRL++ + NCM,3,100.0
+Order-II_Reverse,2,MMRL++ + Raw Energy,3,100.0
+Order-II_Reverse,2,Diagonal Conformal (v1),3,45.49357056835399
+Order-II_Reverse,2,SENTRY-VL NP (Ablation),3,9.210986364166116
+Order-II_Reverse,2,SENTRY-VL v2.4 (Ours),3,9.399401732644419
+Order-II_Reverse,2,SENTRY-VL v2.5 (Ours),3,4.9454178159356665
+Order-II_Reverse,2,MMRL++ + NCM,4,100.0
+Order-II_Reverse,2,MMRL++ + Raw Energy,4,100.0
+Order-II_Reverse,2,Diagonal Conformal (v1),4,32.98780193819006
+Order-II_Reverse,2,SENTRY-VL NP (Ablation),4,11.424232197097536
+Order-II_Reverse,2,SENTRY-VL v2.4 (Ours),4,11.658068559857288
+Order-II_Reverse,2,SENTRY-VL v2.5 (Ours),4,6.525721999903572
+Order-II_Reverse,2,MMRL++ + NCM,5,100.0
+Order-II_Reverse,2,MMRL++ + Raw Energy,5,100.0
+Order-II_Reverse,2,Diagonal Conformal (v1),5,68.37111877772301
+Order-II_Reverse,2,SENTRY-VL NP (Ablation),5,26.805076392311484
+Order-II_Reverse,2,SENTRY-VL v2.4 (Ours),5,26.786594381468703
+Order-II_Reverse,2,SENTRY-VL v2.5 (Ours),5,15.986939379004436
+Order-II_Reverse,2,MMRL++ + NCM,6,100.0
+Order-II_Reverse,2,MMRL++ + Raw Energy,6,100.0
+Order-II_Reverse,2,Diagonal Conformal (v1),6,71.2188832688684
+Order-II_Reverse,2,SENTRY-VL NP (Ablation),6,37.687196270951105
+Order-II_Reverse,2,SENTRY-VL v2.4 (Ours),6,37.66736090449271
+Order-II_Reverse,2,SENTRY-VL v2.5 (Ours),6,26.14301299216503
+Order-II_Reverse,2,MMRL++ + NCM,7,100.0
+Order-II_Reverse,2,MMRL++ + Raw Energy,7,100.0
+Order-II_Reverse,2,Diagonal Conformal (v1),7,66.97819314641744
+Order-II_Reverse,2,SENTRY-VL NP (Ablation),7,48.6658539888934
+Order-II_Reverse,2,SENTRY-VL v2.4 (Ours),7,48.62522010023026
+Order-II_Reverse,2,SENTRY-VL v2.5 (Ours),7,33.130163890017606
+Order-II_Reverse,2,MMRL++ + NCM,8,100.0
+Order-II_Reverse,2,MMRL++ + Raw Energy,8,100.0
+Order-II_Reverse,2,Diagonal Conformal (v1),8,67.6358349990914
+Order-II_Reverse,2,SENTRY-VL NP (Ablation),8,55.73323641650009
+Order-II_Reverse,2,SENTRY-VL v2.4 (Ours),8,55.06087588588043
+Order-II_Reverse,2,SENTRY-VL v2.5 (Ours),8,35.5260766854443
+Order-II_Reverse,2,MMRL++ + NCM,9,100.0
+Order-II_Reverse,2,MMRL++ + Raw Energy,9,100.0
+Order-II_Reverse,2,Diagonal Conformal (v1),9,83.2883288328833
+Order-II_Reverse,2,SENTRY-VL NP (Ablation),9,81.99819981998199
+Order-II_Reverse,2,SENTRY-VL v2.4 (Ours),9,81.99819981998199
+Order-II_Reverse,2,SENTRY-VL v2.5 (Ours),9,57.18571857185719
+Order-III_FineGrainedFirst,2,MMRL++ + NCM,1,100.0
+Order-III_FineGrainedFirst,2,MMRL++ + Raw Energy,1,100.0
+Order-III_FineGrainedFirst,2,Diagonal Conformal (v1),1,0.32995019383005686
+Order-III_FineGrainedFirst,2,SENTRY-VL NP (Ablation),1,0.1781480133987379
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.4 (Ours),1,0.1781480133987379
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.5 (Ours),1,0.3437503920510858
+Order-III_FineGrainedFirst,2,MMRL++ + NCM,2,100.0
+Order-III_FineGrainedFirst,2,MMRL++ + Raw Energy,2,100.0
+Order-III_FineGrainedFirst,2,Diagonal Conformal (v1),2,0.4758051013004409
+Order-III_FineGrainedFirst,2,SENTRY-VL NP (Ablation),2,0.21069375453479935
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.4 (Ours),2,0.23999553496679132
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.5 (Ours),2,0.45347993525701846
+Order-III_FineGrainedFirst,2,MMRL++ + NCM,3,100.0
+Order-III_FineGrainedFirst,2,MMRL++ + Raw Energy,3,100.0
+Order-III_FineGrainedFirst,2,Diagonal Conformal (v1),3,0.5891420809230911
+Order-III_FineGrainedFirst,2,SENTRY-VL NP (Ablation),3,0.29762359010363404
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.4 (Ours),3,0.33120163616660814
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.5 (Ours),3,0.5769318823547368
+Order-III_FineGrainedFirst,2,MMRL++ + NCM,4,100.0
+Order-III_FineGrainedFirst,2,MMRL++ + Raw Energy,4,100.0
+Order-III_FineGrainedFirst,2,Diagonal Conformal (v1),4,0.6677445432497979
+Order-III_FineGrainedFirst,2,SENTRY-VL NP (Ablation),4,0.3395311236863379
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.4 (Ours),4,0.3718674211802749
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.5 (Ours),4,0.6370250606305577
+Order-III_FineGrainedFirst,2,MMRL++ + NCM,5,100.0
+Order-III_FineGrainedFirst,2,MMRL++ + Raw Energy,5,100.0
+Order-III_FineGrainedFirst,2,Diagonal Conformal (v1),5,1.494535519125683
+Order-III_FineGrainedFirst,2,SENTRY-VL NP (Ablation),5,0.7841530054644809
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.4 (Ours),5,0.8415300546448088
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.5 (Ours),5,1.2950819672131149
+Order-III_FineGrainedFirst,2,MMRL++ + NCM,6,100.0
+Order-III_FineGrainedFirst,2,MMRL++ + Raw Energy,6,100.0
+Order-III_FineGrainedFirst,2,Diagonal Conformal (v1),6,41.84907834101382
+Order-III_FineGrainedFirst,2,SENTRY-VL NP (Ablation),6,32.952188940092164
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.4 (Ours),6,17.255184331797235
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.5 (Ours),6,12.067972350230415
+Order-III_FineGrainedFirst,2,MMRL++ + NCM,7,100.0
+Order-III_FineGrainedFirst,2,MMRL++ + Raw Energy,7,100.0
+Order-III_FineGrainedFirst,2,Diagonal Conformal (v1),7,88.28513786146604
+Order-III_FineGrainedFirst,2,SENTRY-VL NP (Ablation),7,74.15601882985878
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.4 (Ours),7,39.41492938802959
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.5 (Ours),7,31.40551445864156
+Order-III_FineGrainedFirst,2,MMRL++ + NCM,8,100.0
+Order-III_FineGrainedFirst,2,MMRL++ + Raw Energy,8,100.0
+Order-III_FineGrainedFirst,2,Diagonal Conformal (v1),8,95.76377952755905
+Order-III_FineGrainedFirst,2,SENTRY-VL NP (Ablation),8,80.84251968503936
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.4 (Ours),8,40.31496062992126
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.5 (Ours),8,33.92125984251968
+Order-III_FineGrainedFirst,2,MMRL++ + NCM,9,100.0
+Order-III_FineGrainedFirst,2,MMRL++ + Raw Energy,9,100.0
+Order-III_FineGrainedFirst,2,Diagonal Conformal (v1),9,99.04
+Order-III_FineGrainedFirst,2,SENTRY-VL NP (Ablation),9,85.46
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.4 (Ours),9,38.04
+Order-III_FineGrainedFirst,2,SENTRY-VL v2.5 (Ours),9,30.74
+Order-IV_RandomFixed,2,MMRL++ + NCM,1,100.0
+Order-IV_RandomFixed,2,MMRL++ + Raw Energy,1,100.0
+Order-IV_RandomFixed,2,Diagonal Conformal (v1),1,0.013691468970152597
+Order-IV_RandomFixed,2,SENTRY-VL NP (Ablation),1,0.0012446789972865998
+Order-IV_RandomFixed,2,SENTRY-VL v2.4 (Ours),1,0.0012446789972865998
+Order-IV_RandomFixed,2,SENTRY-VL v2.5 (Ours),1,0.0
+Order-IV_RandomFixed,2,MMRL++ + NCM,2,100.0
+Order-IV_RandomFixed,2,MMRL++ + Raw Energy,2,100.0
+Order-IV_RandomFixed,2,Diagonal Conformal (v1),2,0.04956112321156078
+Order-IV_RandomFixed,2,SENTRY-VL NP (Ablation),2,0.018259361183206604
+Order-IV_RandomFixed,2,SENTRY-VL v2.4 (Ours),2,0.018259361183206604
+Order-IV_RandomFixed,2,SENTRY-VL v2.5 (Ours),2,0.02086784135223612
+Order-IV_RandomFixed,2,MMRL++ + NCM,3,100.0
+Order-IV_RandomFixed,2,MMRL++ + Raw Energy,3,100.0
+Order-IV_RandomFixed,2,Diagonal Conformal (v1),3,39.024690706228114
+Order-IV_RandomFixed,2,SENTRY-VL NP (Ablation),3,9.89212114812664
+Order-IV_RandomFixed,2,SENTRY-VL v2.4 (Ours),3,8.693662777396478
+Order-IV_RandomFixed,2,SENTRY-VL v2.5 (Ours),3,4.424264822343066
+Order-IV_RandomFixed,2,MMRL++ + NCM,4,100.0
+Order-IV_RandomFixed,2,MMRL++ + Raw Energy,4,100.0
+Order-IV_RandomFixed,2,Diagonal Conformal (v1),4,26.563868184439272
+Order-IV_RandomFixed,2,SENTRY-VL NP (Ablation),4,11.932170087350233
+Order-IV_RandomFixed,2,SENTRY-VL v2.4 (Ours),4,10.541827734233175
+Order-IV_RandomFixed,2,SENTRY-VL v2.5 (Ours),4,5.435362962646563
+Order-IV_RandomFixed,2,MMRL++ + NCM,5,100.0
+Order-IV_RandomFixed,2,MMRL++ + Raw Energy,5,100.0
+Order-IV_RandomFixed,2,Diagonal Conformal (v1),5,22.262589100942744
+Order-IV_RandomFixed,2,SENTRY-VL NP (Ablation),5,9.013566337088985
+Order-IV_RandomFixed,2,SENTRY-VL v2.4 (Ours),5,6.095654173373189
+Order-IV_RandomFixed,2,SENTRY-VL v2.5 (Ours),5,2.752356863646815
+Order-IV_RandomFixed,2,MMRL++ + NCM,6,100.0
+Order-IV_RandomFixed,2,MMRL++ + Raw Energy,6,100.0
+Order-IV_RandomFixed,2,Diagonal Conformal (v1),6,22.44917715392062
+Order-IV_RandomFixed,2,SENTRY-VL NP (Ablation),6,11.773959341723137
+Order-IV_RandomFixed,2,SENTRY-VL v2.4 (Ours),6,9.905614714424008
+Order-IV_RandomFixed,2,SENTRY-VL v2.5 (Ours),6,4.968538238141336
+Order-IV_RandomFixed,2,MMRL++ + NCM,7,100.0
+Order-IV_RandomFixed,2,MMRL++ + Raw Energy,7,100.0
+Order-IV_RandomFixed,2,Diagonal Conformal (v1),7,24.781393671684846
+Order-IV_RandomFixed,2,SENTRY-VL NP (Ablation),7,14.243216442801767
+Order-IV_RandomFixed,2,SENTRY-VL v2.4 (Ours),7,10.805613149433576
+Order-IV_RandomFixed,2,SENTRY-VL v2.5 (Ours),7,5.859551068241233
+Order-IV_RandomFixed,2,MMRL++ + NCM,8,100.0
+Order-IV_RandomFixed,2,MMRL++ + Raw Energy,8,100.0
+Order-IV_RandomFixed,2,Diagonal Conformal (v1),8,25.10907990700341
+Order-IV_RandomFixed,2,SENTRY-VL NP (Ablation),8,15.29348068409822
+Order-IV_RandomFixed,2,SENTRY-VL v2.4 (Ours),8,18.561100671995924
+Order-IV_RandomFixed,2,SENTRY-VL v2.5 (Ours),8,10.519443294372433
+Order-IV_RandomFixed,2,MMRL++ + NCM,9,100.0
+Order-IV_RandomFixed,2,MMRL++ + Raw Energy,9,100.0
+Order-IV_RandomFixed,2,Diagonal Conformal (v1),9,14.320792079207921
+Order-IV_RandomFixed,2,SENTRY-VL NP (Ablation),9,5.263366336633664
+Order-IV_RandomFixed,2,SENTRY-VL v2.4 (Ours),9,9.128712871287128
+Order-IV_RandomFixed,2,SENTRY-VL v2.5 (Ours),9,4.815841584158416
+Order-I_Alpha,3,MMRL++ + NCM,1,100.0
+Order-I_Alpha,3,MMRL++ + Raw Energy,1,100.0
+Order-I_Alpha,3,Diagonal Conformal (v1),1,0.3211682495075838
+Order-I_Alpha,3,SENTRY-VL NP (Ablation),1,0.1819117038226549
+Order-I_Alpha,3,SENTRY-VL v2.4 (Ours),1,0.1819117038226549
+Order-I_Alpha,3,SENTRY-VL v2.5 (Ours),1,0.3362230112032518
+Order-I_Alpha,3,MMRL++ + NCM,2,100.0
+Order-I_Alpha,3,MMRL++ + Raw Energy,2,100.0
+Order-I_Alpha,3,Diagonal Conformal (v1),2,18.656418060588866
+Order-I_Alpha,3,SENTRY-VL NP (Ablation),2,17.86713782741588
+Order-I_Alpha,3,SENTRY-VL v2.4 (Ours),2,6.457395633165246
+Order-I_Alpha,3,SENTRY-VL v2.5 (Ours),2,2.6025612917370613
+Order-I_Alpha,3,MMRL++ + NCM,3,100.0
+Order-I_Alpha,3,MMRL++ + Raw Energy,3,100.0
+Order-I_Alpha,3,Diagonal Conformal (v1),3,28.67206809500522
+Order-I_Alpha,3,SENTRY-VL NP (Ablation),3,22.508888565801822
+Order-I_Alpha,3,SENTRY-VL v2.4 (Ours),3,20.916216180494057
+Order-I_Alpha,3,SENTRY-VL v2.5 (Ours),3,11.783132211633777
+Order-I_Alpha,3,MMRL++ + NCM,4,100.0
+Order-I_Alpha,3,MMRL++ + Raw Energy,4,100.0
+Order-I_Alpha,3,Diagonal Conformal (v1),4,26.993242780191615
+Order-I_Alpha,3,SENTRY-VL NP (Ablation),4,22.071300319357448
+Order-I_Alpha,3,SENTRY-VL v2.4 (Ours),4,19.648021491522638
+Order-I_Alpha,3,SENTRY-VL v2.5 (Ours),4,10.959580038103592
+Order-I_Alpha,3,MMRL++ + NCM,5,100.0
+Order-I_Alpha,3,MMRL++ + Raw Energy,5,100.0
+Order-I_Alpha,3,Diagonal Conformal (v1),5,23.990420595719204
+Order-I_Alpha,3,SENTRY-VL NP (Ablation),5,19.34590630145188
+Order-I_Alpha,3,SENTRY-VL v2.4 (Ours),5,15.64137105223769
+Order-I_Alpha,3,SENTRY-VL v2.5 (Ours),5,8.602005687771292
+Order-I_Alpha,3,MMRL++ + NCM,6,100.0
+Order-I_Alpha,3,MMRL++ + Raw Energy,6,100.0
+Order-I_Alpha,3,Diagonal Conformal (v1),6,33.40230991337825
+Order-I_Alpha,3,SENTRY-VL NP (Ablation),6,27.96679499518768
+Order-I_Alpha,3,SENTRY-VL v2.4 (Ours),6,18.099133782483158
+Order-I_Alpha,3,SENTRY-VL v2.5 (Ours),6,10.789220404234841
+Order-I_Alpha,3,MMRL++ + NCM,7,100.0
+Order-I_Alpha,3,MMRL++ + Raw Energy,7,100.0
+Order-I_Alpha,3,Diagonal Conformal (v1),7,12.715462610899873
+Order-I_Alpha,3,SENTRY-VL NP (Ablation),7,7.0437262357414445
+Order-I_Alpha,3,SENTRY-VL v2.4 (Ours),7,7.534854245880862
+Order-I_Alpha,3,SENTRY-VL v2.5 (Ours),7,3.393536121673004
+Order-I_Alpha,3,MMRL++ + NCM,8,100.0
+Order-I_Alpha,3,MMRL++ + Raw Energy,8,100.0
+Order-I_Alpha,3,Diagonal Conformal (v1),8,9.002904162633108
+Order-I_Alpha,3,SENTRY-VL NP (Ablation),8,4.266609300491198
+Order-I_Alpha,3,SENTRY-VL v2.4 (Ours),8,4.768563335843104
+Order-I_Alpha,3,SENTRY-VL v2.5 (Ours),8,2.6209171417303074
+Order-I_Alpha,3,MMRL++ + NCM,9,100.0
+Order-I_Alpha,3,MMRL++ + Raw Energy,9,100.0
+Order-I_Alpha,3,Diagonal Conformal (v1),9,12.574307304785894
+Order-I_Alpha,3,SENTRY-VL NP (Ablation),9,5.662468513853904
+Order-I_Alpha,3,SENTRY-VL v2.4 (Ours),9,5.365239294710327
+Order-I_Alpha,3,SENTRY-VL v2.5 (Ours),9,3.415617128463476
+Order-II_Reverse,3,MMRL++ + NCM,1,100.0
+Order-II_Reverse,3,MMRL++ + Raw Energy,1,100.0
+Order-II_Reverse,3,Diagonal Conformal (v1),1,41.82966198252944
+Order-II_Reverse,3,SENTRY-VL NP (Ablation),1,9.64046081782504
+Order-II_Reverse,3,SENTRY-VL v2.4 (Ours),1,9.64046081782504
+Order-II_Reverse,3,SENTRY-VL v2.5 (Ours),1,3.9925939992404103
+Order-II_Reverse,3,MMRL++ + NCM,2,100.0
+Order-II_Reverse,3,MMRL++ + Raw Energy,2,100.0
+Order-II_Reverse,3,Diagonal Conformal (v1),2,45.9520226287828
+Order-II_Reverse,3,SENTRY-VL NP (Ablation),2,10.522021359540172
+Order-II_Reverse,3,SENTRY-VL v2.4 (Ours),2,10.522021359540172
+Order-II_Reverse,3,SENTRY-VL v2.5 (Ours),2,4.580152671755725
+Order-II_Reverse,3,MMRL++ + NCM,3,100.0
+Order-II_Reverse,3,MMRL++ + Raw Energy,3,100.0
+Order-II_Reverse,3,Diagonal Conformal (v1),3,46.6104657938697
+Order-II_Reverse,3,SENTRY-VL NP (Ablation),3,11.31851909405229
+Order-II_Reverse,3,SENTRY-VL v2.4 (Ours),3,10.947515636533158
+Order-II_Reverse,3,SENTRY-VL v2.5 (Ours),3,4.949302668893982
+Order-II_Reverse,3,MMRL++ + NCM,4,100.0
+Order-II_Reverse,3,MMRL++ + Raw Energy,4,100.0
+Order-II_Reverse,3,Diagonal Conformal (v1),4,35.91437249891519
+Order-II_Reverse,3,SENTRY-VL NP (Ablation),4,13.593847934043682
+Order-II_Reverse,3,SENTRY-VL v2.4 (Ours),4,13.586615881587194
+Order-II_Reverse,3,SENTRY-VL v2.5 (Ours),4,6.303939057904634
+Order-II_Reverse,3,MMRL++ + NCM,5,100.0
+Order-II_Reverse,3,MMRL++ + Raw Energy,5,100.0
+Order-II_Reverse,3,Diagonal Conformal (v1),5,71.7533267619517
+Order-II_Reverse,3,SENTRY-VL NP (Ablation),5,29.638984721537703
+Order-II_Reverse,3,SENTRY-VL v2.4 (Ours),5,29.620502710694925
+Order-II_Reverse,3,SENTRY-VL v2.5 (Ours),5,14.569985214391325
+Order-II_Reverse,3,MMRL++ + NCM,6,100.0
+Order-II_Reverse,3,MMRL++ + Raw Energy,6,100.0
+Order-II_Reverse,3,Diagonal Conformal (v1),6,70.66349300803333
+Order-II_Reverse,3,SENTRY-VL NP (Ablation),6,37.48884260636715
+Order-II_Reverse,3,SENTRY-VL v2.4 (Ours),6,37.45908955667956
+Order-II_Reverse,3,SENTRY-VL v2.5 (Ours),6,23.504909253198452
+Order-II_Reverse,3,MMRL++ + NCM,7,100.0
+Order-II_Reverse,3,MMRL++ + Raw Energy,7,100.0
+Order-II_Reverse,3,Diagonal Conformal (v1),7,66.28741703914397
+Order-II_Reverse,3,SENTRY-VL NP (Ablation),7,50.41311120140864
+Order-II_Reverse,3,SENTRY-VL v2.4 (Ours),7,50.372477312745495
+Order-II_Reverse,3,SENTRY-VL v2.5 (Ours),7,31.39645130705675
+Order-II_Reverse,3,MMRL++ + NCM,8,100.0
+Order-II_Reverse,3,MMRL++ + Raw Energy,8,100.0
+Order-II_Reverse,3,Diagonal Conformal (v1),8,66.20025440668726
+Order-II_Reverse,3,SENTRY-VL NP (Ablation),8,56.91441032164274
+Order-II_Reverse,3,SENTRY-VL v2.4 (Ours),8,56.96892604034163
+Order-II_Reverse,3,SENTRY-VL v2.5 (Ours),8,33.39996365618753
+Order-II_Reverse,3,MMRL++ + NCM,9,100.0
+Order-II_Reverse,3,MMRL++ + Raw Energy,9,100.0
+Order-II_Reverse,3,Diagonal Conformal (v1),9,80.91809180918092
+Order-II_Reverse,3,SENTRY-VL NP (Ablation),9,70.83708370837084
+Order-II_Reverse,3,SENTRY-VL v2.4 (Ours),9,81.54815481548155
+Order-II_Reverse,3,SENTRY-VL v2.5 (Ours),9,51.06510651065106
+Order-III_FineGrainedFirst,3,MMRL++ + NCM,1,100.0
+Order-III_FineGrainedFirst,3,MMRL++ + Raw Energy,1,100.0
+Order-III_FineGrainedFirst,3,Diagonal Conformal (v1),1,0.3211682495075838
+Order-III_FineGrainedFirst,3,SENTRY-VL NP (Ablation),1,0.1819117038226549
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.4 (Ours),1,0.1819117038226549
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.5 (Ours),1,0.3362230112032518
+Order-III_FineGrainedFirst,3,MMRL++ + NCM,2,100.0
+Order-III_FineGrainedFirst,3,MMRL++ + Raw Energy,2,100.0
+Order-III_FineGrainedFirst,3,Diagonal Conformal (v1),2,0.48696768432215215
+Order-III_FineGrainedFirst,3,SENTRY-VL NP (Ablation),2,0.2246469833119384
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.4 (Ours),2,0.24836747223307473
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.5 (Ours),2,0.4520846123793046
+Order-III_FineGrainedFirst,3,MMRL++ + NCM,3,100.0
+Order-III_FineGrainedFirst,3,MMRL++ + Raw Energy,3,100.0
+Order-III_FineGrainedFirst,3,Diagonal Conformal (v1),3,0.6028785543124895
+Order-III_FineGrainedFirst,3,SENTRY-VL NP (Ablation),3,0.30678123902989973
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.4 (Ours),3,0.33730673545078527
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.5 (Ours),3,0.5754056075336925
+Order-III_FineGrainedFirst,3,MMRL++ + NCM,4,100.0
+Order-III_FineGrainedFirst,3,MMRL++ + Raw Energy,4,100.0
+Order-III_FineGrainedFirst,3,Diagonal Conformal (v1),4,0.6822958771220695
+Order-III_FineGrainedFirst,3,SENTRY-VL NP (Ablation),4,0.35408245755860956
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.4 (Ours),4,0.38156831042845596
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.5 (Ours),4,0.6386418755052546
+Order-III_FineGrainedFirst,3,MMRL++ + NCM,5,100.0
+Order-III_FineGrainedFirst,3,MMRL++ + Raw Energy,5,100.0
+Order-III_FineGrainedFirst,3,Diagonal Conformal (v1),5,1.4398907103825136
+Order-III_FineGrainedFirst,3,SENTRY-VL NP (Ablation),5,0.7404371584699454
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.4 (Ours),5,0.7786885245901639
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.5 (Ours),5,1.2595628415300546
+Order-III_FineGrainedFirst,3,MMRL++ + NCM,6,100.0
+Order-III_FineGrainedFirst,3,MMRL++ + Raw Energy,6,100.0
+Order-III_FineGrainedFirst,3,Diagonal Conformal (v1),6,41.12615207373272
+Order-III_FineGrainedFirst,3,SENTRY-VL NP (Ablation),6,34.409562211981566
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.4 (Ours),6,21.85483870967742
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.5 (Ours),6,13.819124423963133
+Order-III_FineGrainedFirst,3,MMRL++ + NCM,7,100.0
+Order-III_FineGrainedFirst,3,MMRL++ + Raw Energy,7,100.0
+Order-III_FineGrainedFirst,3,Diagonal Conformal (v1),7,88.37928715534633
+Order-III_FineGrainedFirst,3,SENTRY-VL NP (Ablation),7,79.00470746469402
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.4 (Ours),7,50.08069939475454
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.5 (Ours),7,37.007397444519164
+Order-III_FineGrainedFirst,3,MMRL++ + NCM,8,100.0
+Order-III_FineGrainedFirst,3,MMRL++ + Raw Energy,8,100.0
+Order-III_FineGrainedFirst,3,Diagonal Conformal (v1),8,95.69291338582677
+Order-III_FineGrainedFirst,3,SENTRY-VL NP (Ablation),8,86.37007874015748
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.4 (Ours),8,52.25196850393701
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.5 (Ours),8,41.29133858267716
+Order-III_FineGrainedFirst,3,MMRL++ + NCM,9,100.0
+Order-III_FineGrainedFirst,3,MMRL++ + Raw Energy,9,100.0
+Order-III_FineGrainedFirst,3,Diagonal Conformal (v1),9,98.69
+Order-III_FineGrainedFirst,3,SENTRY-VL NP (Ablation),9,91.91
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.4 (Ours),9,51.44
+Order-III_FineGrainedFirst,3,SENTRY-VL v2.5 (Ours),9,39.25
+Order-IV_RandomFixed,3,MMRL++ + NCM,1,100.0
+Order-IV_RandomFixed,3,MMRL++ + Raw Energy,1,100.0
+Order-IV_RandomFixed,3,Diagonal Conformal (v1),1,0.25018047845460656
+Order-IV_RandomFixed,3,SENTRY-VL NP (Ablation),1,0.013691468970152597
+Order-IV_RandomFixed,3,SENTRY-VL v2.4 (Ours),1,0.013691468970152597
+Order-IV_RandomFixed,3,SENTRY-VL v2.5 (Ours),1,0.0024893579945731996
+Order-IV_RandomFixed,3,MMRL++ + NCM,2,100.0
+Order-IV_RandomFixed,3,MMRL++ + Raw Energy,2,100.0
+Order-IV_RandomFixed,3,Diagonal Conformal (v1),2,0.2973667392693647
+Order-IV_RandomFixed,3,SENTRY-VL NP (Ablation),2,0.03130176202835418
+Order-IV_RandomFixed,3,SENTRY-VL v2.4 (Ours),2,0.03391024219738369
+Order-IV_RandomFixed,3,SENTRY-VL v2.5 (Ours),2,0.028693281859324665
+Order-IV_RandomFixed,3,MMRL++ + NCM,3,100.0
+Order-IV_RandomFixed,3,MMRL++ + Raw Energy,3,100.0
+Order-IV_RandomFixed,3,Diagonal Conformal (v1),3,40.221389226193615
+Order-IV_RandomFixed,3,SENTRY-VL NP (Ablation),3,10.340883093113703
+Order-IV_RandomFixed,3,SENTRY-VL v2.4 (Ours),3,10.344402794643015
+Order-IV_RandomFixed,3,SENTRY-VL v2.5 (Ours),3,4.4735406437534095
+Order-IV_RandomFixed,3,MMRL++ + NCM,4,100.0
+Order-IV_RandomFixed,3,MMRL++ + Raw Energy,4,100.0
+Order-IV_RandomFixed,3,Diagonal Conformal (v1),4,29.380859833842344
+Order-IV_RandomFixed,3,SENTRY-VL NP (Ablation),4,12.536573905986375
+Order-IV_RandomFixed,3,SENTRY-VL v2.4 (Ours),4,12.530166798368324
+Order-IV_RandomFixed,3,SENTRY-VL v2.5 (Ours),4,5.495162633748372
+Order-IV_RandomFixed,3,MMRL++ + NCM,5,100.0
+Order-IV_RandomFixed,3,MMRL++ + Raw Energy,5,100.0
+Order-IV_RandomFixed,3,Diagonal Conformal (v1),5,25.530006898137504
+Order-IV_RandomFixed,3,SENTRY-VL NP (Ablation),5,11.811910784088296
+Order-IV_RandomFixed,3,SENTRY-VL v2.4 (Ours),5,8.160496665900206
+Order-IV_RandomFixed,3,SENTRY-VL v2.5 (Ours),5,3.163945734651644
+Order-IV_RandomFixed,3,MMRL++ + NCM,6,100.0
+Order-IV_RandomFixed,3,MMRL++ + Raw Energy,6,100.0
+Order-IV_RandomFixed,3,Diagonal Conformal (v1),6,25.704259438528556
+Order-IV_RandomFixed,3,SENTRY-VL NP (Ablation),6,13.482575024201354
+Order-IV_RandomFixed,3,SENTRY-VL v2.4 (Ours),6,11.043078412391093
+Order-IV_RandomFixed,3,SENTRY-VL v2.5 (Ours),6,5.104065827686351
+Order-IV_RandomFixed,3,MMRL++ + NCM,7,100.0
+Order-IV_RandomFixed,3,MMRL++ + Raw Energy,7,100.0
+Order-IV_RandomFixed,3,Diagonal Conformal (v1),7,28.49244268157096
+Order-IV_RandomFixed,3,SENTRY-VL NP (Ablation),7,14.841191141560744
+Order-IV_RandomFixed,3,SENTRY-VL v2.4 (Ours),7,12.106733976381502
+Order-IV_RandomFixed,3,SENTRY-VL v2.5 (Ours),7,5.940683313801497
+Order-IV_RandomFixed,3,MMRL++ + NCM,8,100.0
+Order-IV_RandomFixed,3,MMRL++ + Raw Energy,8,100.0
+Order-IV_RandomFixed,3,Diagonal Conformal (v1),8,30.086945444122424
+Order-IV_RandomFixed,3,SENTRY-VL NP (Ablation),8,17.25214178795503
+Order-IV_RandomFixed,3,SENTRY-VL v2.4 (Ours),8,24.360648428293896
+Order-IV_RandomFixed,3,SENTRY-VL v2.5 (Ours),8,12.92716328545495
+Order-IV_RandomFixed,3,MMRL++ + NCM,9,100.0
+Order-IV_RandomFixed,3,MMRL++ + Raw Energy,9,100.0
+Order-IV_RandomFixed,3,Diagonal Conformal (v1),9,19.03762376237624
+Order-IV_RandomFixed,3,SENTRY-VL NP (Ablation),9,8.677227722772278
+Order-IV_RandomFixed,3,SENTRY-VL v2.4 (Ours),9,14.843564356435644
+Order-IV_RandomFixed,3,SENTRY-VL v2.5 (Ours),9,6.756435643564356

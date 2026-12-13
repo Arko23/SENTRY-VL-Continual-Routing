@@ -1,0 +1,8 @@
+method,total_error_pct,specialist_error_pct,domain_misrouting_error_pct,false_hijack_error_pct,clip_zero_shot_error_pct,unseen_hijack_rate_pct,in_domain_retention_pct
+MMRL++ Naive Fusion,86.956,0.454,6.457,80.046,0.0,100.0,100.0
+MMRL++ + NCM,83.212,2.982,0.134,80.095,0.0,100.0,100.0
+MMRL++ + Raw Energy,83.567,2.806,0.71,80.051,0.0,100.0,100.0
+Diagonal Conformal (v1),39.224,2.759,0.979,18.307,17.178,23.152,96.583
+SENTRY-VL Hard,34.029,2.681,1.251,9.378,20.719,12.091,96.441
+SENTRY-VL v2.4 (Ours),32.773,2.686,1.24,8.128,20.719,12.091,96.441
+SENTRY-VL v2.5 (Ours),30.365,2.853,0.48,5.231,21.8,6.94,98.152

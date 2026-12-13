@@ -1,0 +1,6 @@
+method,auroc_all_id_vs_ood,fpr95_all_id_vs_ood,seen_id_retention_at_95,unseen_id_retention_at_95,ood_rejection_at_95
+Phase-4 Cosine (Leak-Free),0.2192,0.9989,0.9626,0.2842,0.0409
+MCM (Ming et al.),0.9061,0.4839,0.885,0.9188,0.7339
+SENTRY-VL Conjunctive (Ours),0.8749,0.4412,0.9331,0.3992,0.9288
+SENTRY-VL Pooled-Rank (Ablation),0.801,0.7232,0.9327,0.2731,0.9403
+SENTRY-VL Disjunctive,0.9185,0.4279,0.9528,0.7841,0.8565

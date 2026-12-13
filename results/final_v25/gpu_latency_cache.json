@@ -1,0 +1,8 @@
+{
+  "device": "Tesla T4",
+  "batch_size": 64,
+  "clip_vitb16_ms_per_image": 3.511,
+  "sentry_top1_specialist_suffix_ms_per_image": 2.0438,
+  "naive_10_specialist_suffix_ms_per_image": 20.756,
+  "specialist_speedup_o1_vs_o10": 10.16
+}

@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Runtime caches, datasets, trained checkpoints & archives
+work_v25/
+checkpoints/
+sentry_cache/
+stage3_logits_cache/
+stage4_gb2n_run_cache*/
+external/
+tmp_datasets/
+*.pt
+*.pth
+*.ckpt
+*.zip
+*.tar.gz
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

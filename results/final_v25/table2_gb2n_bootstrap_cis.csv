@@ -1,0 +1,22 @@
+metric,method_a,method_b,mean_diff_pct,ci_low_pct,ci_high_pct,p_value_two_sided
+Base,SENTRY-VL LCO (Ours),Zero-Shot CLIP,19.971,19.395,20.563,0.0
+Base,SENTRY-VL LCO (Ours),MMRL++ Naive Fusion,-9.786,-10.164,-9.412,0.0
+Base,SENTRY-VL LCO (Ours),MMRL++ Class-Only,-4.109,-4.503,-3.735,0.0
+Base,SENTRY-VL LCO (Ours),Leak-Free Phase-4,-4.155,-4.565,-3.78,0.0
+Base,SENTRY-VL LCO (Ours),Calibrated Stacking,-0.557,-0.794,-0.333,0.0
+Base,SENTRY-VL LCO (Ours),SENTRY-VL LCO (v2.4),-0.407,-0.648,-0.161,0.001
+Base,SENTRY-VL LCO (Ours),MMRL++ Oracle,-12.003,-12.42,-11.606,0.0
+Novel,SENTRY-VL LCO (Ours),Zero-Shot CLIP,11.065,10.554,11.54,0.0
+Novel,SENTRY-VL LCO (Ours),MMRL++ Naive Fusion,12.632,12.192,13.109,0.0
+Novel,SENTRY-VL LCO (Ours),MMRL++ Class-Only,4.59,4.325,4.871,0.0
+Novel,SENTRY-VL LCO (Ours),Leak-Free Phase-4,10.658,10.255,11.046,0.0
+Novel,SENTRY-VL LCO (Ours),Calibrated Stacking,0.668,0.504,0.844,0.0
+Novel,SENTRY-VL LCO (Ours),SENTRY-VL LCO (v2.4),0.421,0.244,0.593,0.0
+Novel,SENTRY-VL LCO (Ours),MMRL++ Oracle,-3.743,-3.994,-3.509,0.0
+Unified,SENTRY-VL LCO (Ours),Zero-Shot CLIP,15.174,14.801,15.585,0.0
+Unified,SENTRY-VL LCO (Ours),MMRL++ Naive Fusion,1.485,1.16,1.808,0.0
+Unified,SENTRY-VL LCO (Ours),MMRL++ Class-Only,0.214,-0.045,0.474,0.11
+Unified,SENTRY-VL LCO (Ours),Leak-Free Phase-4,3.192,2.912,3.477,0.0
+Unified,SENTRY-VL LCO (Ours),Calibrated Stacking,0.06,-0.086,0.196,0.427
+Unified,SENTRY-VL LCO (Ours),SENTRY-VL LCO (v2.4),0.077,-0.076,0.227,0.299
+Unified,SENTRY-VL LCO (Ours),MMRL++ Oracle,-7.835,-8.061,-7.585,0.0

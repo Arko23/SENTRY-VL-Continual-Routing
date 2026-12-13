@@ -1,0 +1,43 @@
+dataset,method,base_acc,base_std,novel_acc,novel_std,hm,hm_std,oracle_retention_pct
+EuroSAT,Zero-Shot CLIP,49.82,0.0,34.68,0.0,40.9,0.0,47.3
+EuroSAT,MMRL++ Naive Fusion,96.28,0.34,45.93,5.24,62.03,4.85,71.84
+EuroSAT,MMRL++ Class-Only,92.24,1.3,60.51,7.47,72.82,5.81,84.07
+EuroSAT,Leak-Free Phase-4,89.39,0.48,37.44,3.51,52.67,3.36,60.9
+EuroSAT,Calibrated Stacking,74.95,12.17,73.03,4.67,73.05,3.63,84.5
+EuroSAT,SENTRY-VL LCO (Ours),75.09,8.65,74.9,2.39,74.71,4.19,86.38
+EuroSAT,MMRL++ Oracle,96.94,0.29,78.18,3.3,86.51,1.96,100.0
+OxfordPets,Zero-Shot CLIP,79.85,0.0,90.36,0.0,84.78,0.0,88.46
+OxfordPets,MMRL++ Naive Fusion,93.02,0.76,88.31,1.06,90.6,0.91,94.53
+OxfordPets,MMRL++ Class-Only,89.82,0.82,92.51,0.4,91.15,0.58,95.1
+OxfordPets,Leak-Free Phase-4,87.84,0.86,91.38,0.13,89.57,0.46,93.46
+OxfordPets,Calibrated Stacking,90.39,1.36,92.32,0.81,91.33,0.41,95.29
+OxfordPets,SENTRY-VL LCO (Ours),89.0,0.96,93.68,0.61,91.28,0.6,95.23
+OxfordPets,MMRL++ Oracle,95.08,0.67,96.63,0.24,95.85,0.32,100.0
+DTD,Zero-Shot CLIP,39.48,0.0,44.13,0.0,41.68,0.0,57.95
+DTD,MMRL++ Naive Fusion,77.92,0.7,32.75,1.38,46.1,1.4,64.09
+DTD,MMRL++ Class-Only,68.58,1.12,46.49,1.9,55.4,1.72,77.01
+DTD,Leak-Free Phase-4,71.04,1.31,42.32,1.11,53.04,1.19,73.73
+DTD,Calibrated Stacking,67.33,1.79,52.32,0.95,58.87,1.13,81.85
+DTD,SENTRY-VL LCO (Ours),65.21,4.23,53.04,1.64,58.4,1.36,81.18
+DTD,MMRL++ Oracle,84.24,0.71,62.75,0.72,71.92,0.69,100.0
+Caltech101,Zero-Shot CLIP,81.48,0.0,91.78,0.0,86.33,0.0,91.14
+Caltech101,MMRL++ Naive Fusion,93.12,0.36,93.62,0.33,93.37,0.21,98.57
+Caltech101,MMRL++ Class-Only,92.06,0.91,94.46,0.33,93.24,0.54,98.44
+Caltech101,Leak-Free Phase-4,91.01,0.81,93.55,0.26,92.26,0.29,97.41
+Caltech101,Calibrated Stacking,88.91,1.61,94.59,0.22,91.65,0.77,96.76
+Caltech101,SENTRY-VL LCO (Ours),90.16,0.98,94.46,0.33,92.25,0.42,97.4
+Caltech101,MMRL++ Oracle,94.23,0.7,95.22,0.21,94.72,0.28,100.0
+FGVCAircraft,Zero-Shot CLIP,16.09,0.0,24.48,0.0,19.41,0.0,48.11
+FGVCAircraft,MMRL++ Naive Fusion,48.0,0.12,19.46,1.13,27.67,1.13,68.56
+FGVCAircraft,MMRL++ Class-Only,35.87,1.01,26.35,0.6,30.37,0.22,75.26
+FGVCAircraft,Leak-Free Phase-4,37.98,0.84,21.48,0.31,27.43,0.2,67.97
+FGVCAircraft,Calibrated Stacking,40.3,0.38,28.27,0.65,33.23,0.47,82.34
+FGVCAircraft,SENTRY-VL LCO (Ours),39.08,0.05,28.43,0.66,32.91,0.43,81.57
+FGVCAircraft,MMRL++ Oracle,50.52,0.11,33.59,0.27,40.35,0.16,100.0
+Flowers102,Zero-Shot CLIP,60.41,0.0,69.12,0.0,64.48,0.0,74.75
+Flowers102,MMRL++ Naive Fusion,97.34,0.17,65.08,1.03,78.0,0.72,90.44
+Flowers102,MMRL++ Class-Only,93.04,0.18,73.09,0.46,81.87,0.22,94.92
+Flowers102,Leak-Free Phase-4,94.64,0.18,70.83,0.23,81.02,0.14,93.94
+Flowers102,Calibrated Stacking,88.45,2.37,76.41,0.23,81.97,0.98,95.04
+Flowers102,SENTRY-VL LCO (Ours),88.44,2.36,76.43,0.2,81.98,0.95,95.05
+Flowers102,MMRL++ Oracle,97.98,0.17,77.03,0.31,86.25,0.25,100.0

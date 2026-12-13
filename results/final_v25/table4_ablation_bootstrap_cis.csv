@@ -1,0 +1,14 @@
+method_a,method_b,mean_diff_pct,ci_low_pct,ci_high_pct,p_value_two_sided
+14. Full SENTRY-VL v2.5 (Ours),1. Oracle Task-ID (Upper Bound),-2.69,-2.72,-2.661,0.0
+14. Full SENTRY-VL v2.5 (Ours),2. Zero-Shot CLIP,14.898,14.817,14.982,0.0
+14. Full SENTRY-VL v2.5 (Ours),3. Uniform Fusion (No Router),37.49,37.416,37.571,0.0
+14. Full SENTRY-VL v2.5 (Ours),4. Diagonal Cov (v1 Cross-Fit),5.758,5.718,5.798,0.0
+14. Full SENTRY-VL v2.5 (Ours),5. In-Sample (No LOO),1.15,1.108,1.195,0.0
+14. Full SENTRY-VL v2.5 (Ours),6. View 1 Only (IW-LOO),2.811,2.776,2.845,0.0
+14. Full SENTRY-VL v2.5 (Ours),7. View 2 Only (Ridge-LOO),44.827,44.748,44.919,0.0
+14. Full SENTRY-VL v2.5 (Ours),8. NP Synthetic Negatives,2.815,2.781,2.845,0.0
+14. Full SENTRY-VL v2.5 (Ours),9. Hard Deferral (w0=0),2.824,2.791,2.853,0.0
+14. Full SENTRY-VL v2.5 (Ours),10. Low-Rank (r=64),5.523,5.483,5.566,0.0
+14. Full SENTRY-VL v2.5 (Ours),11. Low-Rank (r=128),2.352,2.322,2.382,0.0
+14. Full SENTRY-VL v2.5 (Ours),12. SENTRY-VL v2.4 (Vocab-Agnostic),1.936,1.907,1.962,0.0
+14. Full SENTRY-VL v2.5 (Ours),13. + Vocab-Aware Smooth (No NCM Tie),0.631,0.615,0.647,0.0
