@@ -311,7 +311,7 @@ def build_svg() -> str:
           <text x="567" y="311" text-anchor="middle" font-family="{font}" font-size="11" font-weight="800" fill="#FFFFFF">LEVEL 1</text>
 
           <rect x="698" y="295" width="66" height="24" rx="12" fill="#0C4A6E" opacity="0.45"/>
-          <text x="731" y="311" text-anchor="middle" font-family="{font}" font-size="11" font-weight="700" fill="#E0F2FE">0.46 ms</text>
+          <text x="731" y="311" text-anchor="middle" font-family="{font}" font-size="11" font-weight="700" fill="#E0F2FE">0.48 ms</text>
 
           <text x="648" y="364" text-anchor="middle" font-family="{font}" font-size="16" font-weight="800" fill="#0F172A">Conformal Gate</text>
           <text x="648" y="384" text-anchor="middle" font-family="{font}" font-size="11.5" font-weight="600" fill="#0369A1">Known vs. Unseen Domain</text>

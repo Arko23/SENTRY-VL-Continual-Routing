@@ -21,7 +21,7 @@ SENTRY-VL eliminates the human task-ID and Base-vs-Novel oracle assumptions acro
 ## Core Technical Contributions
 
 - **Level 1 — Exact-LOO Dual-View Conformal Gate (`src/selective_routing.py`):**
-  Stores a compact **0.74 MB/task** (fp16) domain signature combining closed-form Leave-One-Out (LOO) shrunk Inverse-Wishart visual Mahalanobis geometry (View 1) and CLIP-anchored Ridge residual alignment (View 2). Activates **Top-1 sparse MMRL++ specialists** (`O(1)`, **10.16× GPU speedup**, **0.46 ms/img CPU**) using **Conformal-Gated NCM Tie-Breaking** inside the valid $(1-\alpha)$ conformal set and **Vocab-Aware Smooth Fallback** to frozen CLIP on unseen domains.
+  Stores a compact **0.74 MB/task** (fp16) domain signature combining closed-form Leave-One-Out (LOO) shrunk Inverse-Wishart visual Mahalanobis geometry (View 1) and CLIP-anchored Ridge residual alignment (View 2). Activates **Top-1 sparse MMRL++ specialists** (`O(1)`, **10.16× GPU speedup**, **0.48 ms/img CPU**) using **Conformal-Gated NCM Tie-Breaking** inside the valid $(1-\alpha)$ conformal set and **Vocab-Aware Smooth Fallback** to frozen CLIP on unseen domains.
 - **Level 2 — Multimodal Base-Only LCO Gate with Unsaturated Log-Odds (`src/lco_b2n_gate.py`):**
   Arbitrates Base (Fusion branch) vs. Novel (Class branch) without ever touching Novel images or test streams. Calibrates a 4-signal multimodal logistic gate (`0.943` macro AUROC across 6 datasets) and log-odds arbitration parameters strictly on Leave-Class-Out (LCO) splits of Base training support.
 - **Level 3 — Decoupled Conformal-Conjunctive Open-World OOD Shield (`src/open_world_safety.py`):**
@@ -48,7 +48,7 @@ All tables below are directly backed by the verified 3-seed CSV/JSON artifacts i
 | *MMRL++ Oracle (Upper Bound)* | *59.35* | *72.48* | *85.37* | *70.02* | *Oracle Task ID* |
 
 - **98.07% Oracle Retention** on Last Accuracy (**10/10 per-dataset sweep over RAIL-Primal**).
-- **96.92% Step-10 Mean Diagonal Domain Routing** (1.76% Safe CLIP Pass, 1.32% Cross-Domain Error, **0.46 ms/img** CPU).
+- **96.92% Step-10 Mean Diagonal Domain Routing** (1.76% Safe CLIP Pass, 1.32% Cross-Domain Error, **0.48 ms/img** CPU).
 - Paired stratified bootstrap ($B=2{,}000$): SENTRY-VL v2.5 outperforms RAIL-Primal on Average by **+3.18%** ($p = 0.0000$).
 
 ### Track 2: Unified Generalized Base-to-Novel (6 Datasets × 3 Seeds, Zero Oracle)
@@ -60,7 +60,7 @@ All tables below are directly backed by the verified 3-seed CSV/JSON artifacts i
 | MMRL++ Naive Fusion | 84.28 | 57.53 | 66.30 | 81.34% | — |
 | MMRL++ Class-Only | 78.60 | 65.57 | 70.81 | 87.47% | — |
 | Calibrated Stacking (LCO-tuned) | 75.05 ± 1.70 | 69.49 ± 1.04 | 71.68 ± 0.36 | 89.30% | — |
-| **SENTRY-VL LCO v2.5 (Ours)** | **74.49 ± 0.95** | **70.16 ± 0.10** | **71.92 ± 0.45** | **89.47%** | **0.9426** |
+| **SENTRY-VL LCO v2.5 (Ours)** | **74.59 ± 0.15** | **70.14 ± 0.18** | **71.95 ± 0.14** | **89.45%** | **0.9426** |
 | *MMRL++ Oracle (Standard B2N)* | *86.50* | *73.90* | *79.27* | *100.00%* | *Oracle* |
 
 ### Track 3: Clean Open-World OOD Safety (5 Sanitized OOD Benchmarks × 3 Seeds)

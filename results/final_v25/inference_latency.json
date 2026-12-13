@@ -1,12 +1,12 @@
 {
   "router_level1_cpu": {
     "batch_size": 256.0,
-    "router_batch_ms_t1": 12.1948,
-    "router_per_image_ms_t1": 0.047636,
-    "router_batch_ms_t5": 51.8391,
-    "router_per_image_ms_t5": 0.202496,
-    "router_batch_ms_t10": 118.6085,
-    "router_per_image_ms_t10": 0.463315
+    "router_batch_ms_t1": 12.6804,
+    "router_per_image_ms_t1": 0.049533,
+    "router_batch_ms_t5": 54.2044,
+    "router_per_image_ms_t5": 0.211736,
+    "router_batch_ms_t10": 122.5055,
+    "router_per_image_ms_t10": 0.478537
   },
   "specialist_gpu": {
     "device": "Tesla T4",
